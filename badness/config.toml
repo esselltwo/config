@@ -1,0 +1,6 @@
+[format]
+line-width = 80
+indent-width = 2
+
+[lint]
+ignore = ["redundant-script-braces"]

@@ -15,27 +15,12 @@ vim.lsp.config["tinymist"] = {
 
 vim.lsp.enable("tinymist")
 
--- vim.env.LATEXINDENT_CONFIG = vim.fn.stdpath("config") .. "/latexindent/indentconfig.yaml"
-
-vim.lsp.config["texlab"] = {
-
-    cmd = { "texlab" },
-
-    filetypes = { "tex" },
-
-    settings = {
-        texlab = {
-            latexFormatter = "latexindent",
-            latexindent = {
-                global = true,
-                modifyLineBreaks = true,
-            },
-        }
-    }
-
+vim.lsp.config.badness = {
+  cmd = { "badness", "lsp" },
+  filetypes = { "tex", "latex", "plaintex", "bib" },
+  root_markers = { "badness.toml", ".git" },
 }
-
-vim.lsp.enable("texlab")
+vim.lsp.enable("badness")
 
 vim.keymap.set("n", "<leader>f", function()
     vim.lsp.buf.format({async = false, timeout_ms = 10000})

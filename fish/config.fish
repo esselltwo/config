@@ -1,5 +1,7 @@
 if status is-interactive
     # Commands to run in interactive sessions can go here
+    export EDITOR=nvim
+    export VISUAL=neovide
 end
 
 
@@ -10,3 +12,5 @@ alias la='ls -A'
 alias l='ls -CF'
 
 alias lg='lazygit'
+
+alias nv='neovide --fork'

@@ -74,7 +74,7 @@ bindsym $mod+c exec ~/.config/i3/textbox.sh
 bindsym $mod+u exec --no-startup-id ~/my-config/util-scripts/rofi-menu.sh
 
 # todo list
-bindsym $mod+Shift+t exec kitty --class todo-tuxedo --directory /home/cmcs/todo tuxedo
+bindsym $mod+Shift+t exec kitty --class todo-tuxedo ~/.config/i3/todo-tuxedo.sh
 
 # change focus
 bindsym $mod+h focus left

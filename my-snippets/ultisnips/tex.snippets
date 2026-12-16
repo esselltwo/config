@@ -138,6 +138,14 @@ snippet ilf "inline fraction" iA
 \\frac{$1}{$2}$0
 endsnippet
 
+
+context "math()"
+snippet mat "smart matrix environment" w 
+\\begin{${1:p/b/v/V/B/small}matrix}
+  ${0:${VISUAL}}
+\\end{$1matrix}
+endsnippet
+
 # these are for environments frequently used with a single character
 # like mathfrak, mathcal , vector arros, etc
 # there are also tabbed versions for visual stuff
